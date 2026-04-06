@@ -78,15 +78,15 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Build the slide-in drawer panel INSIDE mobileOverlay */
   if (overlay) {
     overlay.innerHTML = `
-      <div class="mobile-menu" style="background:#000;">
+      <div class="mobile-menu" style="background:#000; border-radius:10px; padding:2rem 1.5rem; width:80%; max-width:320px;">
         <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
         <div class="mobile-logo">Ivory<span>Bliss</span> Spa</div>
-        <ul class="mobile-nav-links" style="list-style:none;">
-          <li><a href="#services" style="background:#000;color:#fff;">Services</a></li>
-          <li><a href="#about" style="background:#000; color:#fff;">About</a></li>
-          <li><a href="#booking" style="background:#000;color:#fff;">Book Now</a></li>
-          <li><a href="#contact" style="background:#000;color:#fff;">Contact</a></li>
-          <li><a href="#reviews" style="background:#000;color:#fff;">Reviews</a></li>
+        <ul class="mobile-nav-links" style="list-style:none; margin:0; padding:0;">
+          <li><a href="#services" style="color:#fff;">Services</a></li>
+          <li><a href="#about" style="color:#fff;">About</a></li>
+          <li><a href="#booking" style="color:#fff;">Book Now</a></li>
+          <li><a href="#contact" style="color:#fff;">Contact</a></li>
+          <li><a href="#reviews" style="color:#fff;">Reviews</a></li>
         </ul>
         <button class="mobile-reserve" id="mobileReserve">✦ Reserve a Treatment</button>
       </div>
