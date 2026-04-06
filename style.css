@@ -1153,13 +1153,14 @@ footer::before {
 
 /* Bottom bar */
 .footer-bottom {
-  border-top: 1px solid rgba(201,169,110,0.1);
+  border-top: 1px solid rgba(97, 89, 76, 0.747);
   padding: 1.2rem 4rem;
   text-align: center;
 }
 .footer-bottom p {
-  font-size: 0.65rem; letter-spacing: 0.14em;
-  color: rgba(255,255,255,0.18);
+  font-size: 0.85rem; 
+  letter-spacing: 0.14em;
+  color: rgba(139, 109, 109, 0.582);
 }
 
 
