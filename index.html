@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVORY BLISS SPA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!-- nav starts here -->
+     <nav>
+        <div class="nav-logo">Ivory<span>Bliss</span> Spa</div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+        </ul>
+          <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Reserve</button>
+
+        <div class="collab">
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="mobile-overlay" id="mobileOverlay"></div>
+        </div>
+
+     </nav>
+     <!-- nav ends here -->
+
+
+
+     <!-- hero-section starts here -->
+      <section class="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">Luxury Wellness Experience</div>
+            <h1 class="hero-title">Where Silence<br>Becomes <em>Sanctuary</em></h1>
+            <p class="hero-sub">Award-winning treatments · Expert therapists · Pure indulgence</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book a Treatment</button>
+                <button class="btn-outline" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Explore Services</button>
+            </div>
+        </div>
+      </section>
+      <!-- hero section ends here -->
+
+
+
+
+      <!-- main starts here -->
+        <main class="scroll">
+            <div class="gold-strip">
+                <span class="strip-item">✦ Award-Winning Spa</span>
+                <span class="strip-item">✦ Certified Therapists</span>
+                <span class="strip-item">✦ Premium Organic Products</span>
+                <span class="strip-item">✦ Private Suites Available</span>
+
+                <span class="strip-item">✦ Award-Winning Spa</span>
+                <span class="strip-item">✦ Certified Therapists</span>
+                <span class="strip-item">✦ Premium Organic Products</span>
+                <span class="strip-item">✦ Private Suites Available</span>
+            </div>
+        </main>
+        <!-- main ends here -->
+
+
+
+
+        <!-- article starts here -->
+         <article class="art" id="about">
+            <div class="imgtag">
+                <img src="images/Customer spa.jpg" alt="">
+
+                <div class="join">
+                    <h4 class="plus">15+Years of Excellence</h4>
+                </div>
+            </div>
+
+            <div class="holder">
+                <div class="story">Our Story</div>
+                <h3 class="font">A Ritual of <em>Timeless Beauty</em></h3>
+                <p class="para">Nestled in the heart of the city, Ivory Bliss Spa was founded on a singular belief — that true luxury is the art of feeling deeply restored. Our sanctuary blends ancient healing traditions with modern wellness science.</p>
+                <p class="para">Each treatment is personally curated, each detail intentional. From the temperature of the stones to the fragrance that greets you at the door, every element is designed to transport you beyond the ordinary.</p>
+
+                <div class="btndiv">
+                    <button class="btn">Discover our Treatments</button>
+                </div>
+            </div>
+         </article>
+         <!-- article ends here -->
+
+
+
+         <!-- section starts here -->
+          <section class="treatment-section" id="services">
+            <div class="offer">Our Offerings</div>
+            <h3 class="treat">Curated <em>Treatments</em></h3>
+
+            <div class="service-grid">
+                <div class="card">
+                    <img src="images/Blossom-facial.jpg" alt="Blossom-facial">
+
+                    <div class="icon">
+                        <h4 class="service-name">Blossom Facial</h4>
+                        <div class="tagline">Signature Experience</div>
+                        <p class="service-desc">Rose quartz and botanical actives revive your skin's natural luminosity with this 90-minute transformative ritual</p>
+                        <div class="service-price">₦85,000<small>/ session</small></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Hot stone.jpg" alt="Hot stone">
+
+                    <div class="icon">
+                        <h4 class="service-name">Hot Stone Journey</h4>
+                        <div class="tagline">Deep Restoration</div>
+                        <p class="service-desc">Volcanic basalt stone melt away tension while essential oils penerate deeply to restore balance and energy.</p>
+                        <div class="service-price">₦95,000<small>/ session</small></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Himalayan ritual.jpeg" alt="Himalayan ritual">
+
+                    <div class="icon">
+                        <h4 class="service-name">Himalayan Ritual</h4>
+                        <div class="tagline">Total Detox</div>
+                        <p class="service-desc">Ancient salt therapy combined with a full-body exfoliation and nourishing wrap for complete cellular renewal.</p>
+                        <div class="service-price">₦110,000<small>/ session</small></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Ayurvedic Massage.jpg" alt="Ayurvidic Massage">
+
+                    <div class="icon">
+                        <h4 class="service-name">Ayurvedic Massage</h4>
+                        <div class="tagline">Ancient Wisdom</div>
+                        <p class="service-desc">Traditional techniques using warm herbal oils calibrated to your dosha for profound mind-body harmony.</p>
+                        <div class="service-price">₦78,000<small>/ session</small></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Couples retreat.jpg" alt="Couple retreat">
+
+                    <div class="icon">
+                        <h4 class="service-name">Couples Retreat</h4>
+                        <div class="tagline">Shared Luxury</div>
+                        <p class="service-desc">An intimate dual-treatment suite experience complete with champagne, chocolates, and a private jacuzzi soak.</p>
+                        <div class="service-price">₦195,000<small>/ couple</small></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Ivory bliss day.jpg" alt="Ivory bliss day">
+
+                    <div class="icon">
+                        <h4 class="service-name">Ivory Bliss Day</h4>
+                        <div class="tagline">Full Immersion</div>
+                        <p class="service-desc">Our premier all-day package: facial, massage, body treatment, lunch, and unlimited access to thermal pools.</p>
+                        <div class="service-price">₦250,000<small>/ day</small></div>
+                    </div>
+                </div>
+            </div>
+          </section>
+          <!-- treatment section ends here -->
+
+
+
+
+          <!-- section number starts here -->
+           <section class="number-section">
+            <div class="item-grid">
+                <div class="item">
+                    <div class="exp-num">12K+</div>
+                    <div class="exp-label">Guests Served</div>
+                </div>
+
+                <div class="item">
+                    <div class="exp-num">24</div>
+                    <div class="exp-label">Expert Therapists</div>
+                </div>
+
+                <div class="item">
+                    <div class="exp-num">6</div>
+                    <div class="exp-label">Luxury Awards</div>
+                </div>
+            </div>
+           </section>
+           <!-- number section ends here -->
+
+
+
+
+           <!-- booking section ends here -->
+            <section class="booking" id="booking">
+  <div class="booking-inner">
+    <div class="booking-header">
+      <p class="eyebrow">Reservations</p>
+      <h2 class="section-title">Book Your <em>Escape</em></h2>
+      <div class="divider-gold" style="margin:1.5rem auto"></div>
+    </div>
+    <div class="booking-form">
+      <div class="form-section-title">Personal Details</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">First Name</label>
+          <input class="form-control" type="text" placeholder="Your first name" id="fname">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Last Name</label>
+          <input class="form-control" type="text" placeholder="Your last name" id="lname">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-control" type="email" placeholder="your@email.com" id="email">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input class="form-control" type="tel" placeholder="+234 000 000 0000" id="phone">
+        </div>
+      </div>
+
+      <div class="form-section-title" style="margin-top:2rem">Treatment & Schedule</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Select Treatment</label>
+          <select class="form-control" id="treatment" onchange="updateSummary()">
+            <option value="">Choose a treatment...</option>
+            <option value="Blossom Facial|85000">Blossom Facial — ₦85,000</option>
+            <option value="Hot Stone Journey|95000">Hot Stone Journey — ₦95,000</option>
+            <option value="Himalayan Ritual|110000">Himalayan Ritual — ₦110,000</option>
+            <option value="Ayurvedic Massage|78000">Ayurvedic Massage — ₦78,000</option>
+            <option value="Couples Retreat|195000">Couples Retreat — ₦195,000</option>
+            <option value="The Ivory Bliss Day|250000">The Ivory Bliss Day — ₦250,000</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Date</label>
+          <input class="form-control" type="date" id="date" min="">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Preferred Time</label>
+          <select class="form-control" id="time">
+            <option value="">Select time...</option>
+            <option>10:00 AM</option>
+            <option>11:30 AM</option>
+            <option>1:00 PM</option>
+            <option>2:30 PM</option>
+            <option>4:00 PM</option>
+            <option>5:30 PM</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Number of Guests</label>
+          <select class="form-control" id="guests">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4+ Guests (Group)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label class="form-label">Special Requests</label>
+          <textarea class="form-control" rows="3" placeholder="Allergies, preferences, special occasions..."></textarea>
+        </div>
+      </div>
+
+      <!-- PAYMENT SECTION -->
+      <div class="payment-section">
+        <div class="form-section-title">Secure Payment</div>
+        
+        <div class="payment-methods">
+          <button class="pay-method active" onclick="selectPayMethod(this,'card')">💳 Card</button>
+          <button class="pay-method" onclick="selectPayMethod(this,'bank')">🏦 Bank Transfer</button>
+          <button class="pay-method" onclick="selectPayMethod(this,'paystack')">⚡ Paystack</button>
+          <button class="pay-method" onclick="selectPayMethod(this,'flutterwave')">🌊 Flutterwave</button>
+        </div>
+
+        <div id="pay-card">
+          <div class="form-row single" style="margin-bottom:1rem">
+            <div class="form-group card-input-wrap">
+              <label class="form-label">Card Number</label>
+              <input class="form-control" type="text" placeholder="1234  5678  9012  3456" maxlength="19" id="cardnum" oninput="formatCard(this)">
+              <div class="card-icons">VISA · MC</div>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="form-group">
+              <label class="form-label">Name on Card</label>
+              <input class="form-control" type="text" placeholder="Full name as on card">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Expiry</label>
+              <input class="form-control" type="text" placeholder="MM / YY" maxlength="7" oninput="formatExpiry(this)">
+            </div>
+            <div class="form-group">
+              <label class="form-label">CVV</label>
+              <input class="form-control" type="password" placeholder="•••" maxlength="4">
+            </div>
+          </div>
+        </div>
+
+        <div id="pay-bank" style="display:none">
+          <div style="background:var(--cream);padding:1.5rem;border:1px solid var(--cream-dark)">
+            <p style="font-size:0.8rem;color:var(--muted);margin-bottom:1rem">Transfer to the account below and include your name as reference:</p>
+            <div style="display:grid;gap:0.5rem;font-size:0.82rem">
+              <div style="display:flex;justify-content:space-between"><span style="color:var(--muted)">Bank</span><strong>First Bank of Nigeria</strong></div>
+              <div style="display:flex;justify-content:space-between"><span style="color:var(--muted)">Account Name</span><strong>Ivory Bliss Spa Ltd</strong></div>
+              <div style="display:flex;justify-content:space-between"><span style="color:var(--muted)">Account Number</span><strong style="color:var(--gold);font-family:var(--font-serif);font-size:1rem">80 2762 6795</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="pay-paystack" style="display:none">
+          <div style="background:var(--cream);padding:1.5rem;border:1px solid var(--cream-dark);text-align:center">
+            <div style="font-size:2rem;margin-bottom:0.5rem">⚡</div>
+            <p style="font-size:0.85rem;color:var(--muted)">You'll be redirected to Paystack's secure checkout to complete your payment via card, bank transfer, or USSD.</p>
+          </div>
+        </div>
+
+        <div id="pay-flutterwave" style="display:none">
+          <div style="background:var(--cream);padding:1.5rem;border:1px solid var(--cream-dark);text-align:center">
+            <div style="font-size:2rem;margin-bottom:0.5rem">🌊</div>
+            <p style="font-size:0.85rem;color:var(--muted)">Complete your payment via Flutterwave — supports cards, mobile money, and over 30 currencies.</p>
+          </div>
+        </div>
+
+        <div class="summary-box" id="summary-box">
+          <div class="summary-row"><span>Treatment</span><span id="sum-treatment">— Select above</span></div>
+          <div class="summary-row"><span>Date & Time</span><span id="sum-datetime">— Not selected</span></div>
+          <div class="summary-row"><span>Booking Fee (10%)</span><span id="sum-fee">—</span></div>
+          <div class="summary-total">
+            <span>Total Due Today</span>
+            <span id="sum-total">—</span>
+          </div>
+        </div>
+
+        <div class="secure-badge">
+          <div class="secure-icon">🔒</div>
+          <span>All transactions are SSL encrypted and processed securely. Your card details are never stored.</span>
+        </div>
+
+        <button class="btn-book" onclick="submitBooking()">✦ Confirm & Pay Securely ✦</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- form section ends here -->
+
+
+
+
+<!-- SUCCESS MODAL -->
+    <div class="success-modal" id="successModal">
+        <div class="success-box">
+            <div class="success-check">✓</div>
+            <h2>Reservation <em>Confirmed</em></h2>
+            <p>Your sanctuary awaits. A confirmation has been sent to your email. Our team will reach out within 24 hours to finalize your details.</p>
+            <p class="thankyou">Thank you for choosing Ivory Bliss Spa</p>
+            <br>
+            <button class="btn-close-modal" onclick="document.getElementById('successModal').classList.remove('show')">Close</button>
+        </div>
+    </div>
+
+
+
+
+<!-- review section starts here -->
+ <section class="review-section" id="reviews">
+    <div class="guest">Guest Stories</div>
+    <h3 class="words">In Their Own <em>Words</em></h3>
+
+    <div class="collect">
+        <div class="good">
+            <div class="star">★★★★★</div>
+            <p class="confirm">"The Himalayan Ritual was unlike anything I've ever experienced. I walked in stressed and walked out a completely new person. Ivory Bliss is my monthly ritual now."</p>
+            <div class="name">Adaeze Okonkwo</div>
+            <span class="location">Lagos, Nigeria</span>
+        </div>
+
+        <div class="good">
+            <div class="star">★★★★★</div>
+            <p class="confirm">"We booked the Couples Retreat for our anniversary. The private suite, the attention to detail, the sheer quality of every moment — it was flawless. Worth every naira."</p>
+            <div class="name">Emeka & Chisom Diala</div>
+            <span class="location">Abuja, Nigeria</span>
+        </div>
+
+        <div class="good">
+            <div class="star">★★★★★</div>
+            <p class="confirm">"I've visited luxury spas across Paris and Dubai. Ivory Bliss Spa belongs in that conversation. The therapists are exceptional and the ambiance is truly world-class."</p>
+            <div class="name">Ngozi Amaka-Peters</div>
+            <span class="location">Port Harcourt, Nigeria</span>
+        </div>
+    </div>
+ </section>
+ <!-- review ends here -->
+
+
+
+
+
+ <!-- footer starts here -->
+  <footer id="contact">
+    <div class="footer-grid">
+        <div footer-brand>
+            <div class="footer-logo">Ivory<span>Bliss</span> Spa</div>
+            <p class="clean">A sanctuary of luxury and restoration in the heart of the city. Where every moment is curated for your wellbeing</p>
+
+            <div class="social-links">
+                <a href=""><i class="fab fa-instagram"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+                <a href=""><i class="fab fa-facebook"></i></a>
+                <a href=""><i class="fab fa-whatsapp"></i></a>
+                <a href=""><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Treatments</h4>
+            <ul>
+                <li><a href="#">Facials</a></li>
+                <li><a href="#">Body Rituals</a></li>
+                <li><a href="#">Massages</a></li>
+                <li><a href="#">Couples</a></li>
+                <li><a href="#">Day Packages</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>The Spa</h4>
+            <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">Gift Vouchers</a></li>
+                <li><a href="#">Memberships</a></li>
+                <li><a href="#">Press</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col" id="contact">
+            <h4>Visit Us</h4>
+            <ul>
+                <li><a href="#">14 Bourdillon Road, Ikoyi</a></li>
+                <li><a href="#">Lagos, Nigeria</a></li>
+                <li><a href="#">+234 (0) 901 234 5678</a></li>
+                <li><a href="#">hello@ivorybliss.ng</a></li>
+                <li><a href="#">Mon – Sun · 9AM – 9PM</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div>
+        <p>&copy; <span id="year"></span> 2026 Ivory Bliss Spa. All rights reserved. · Luxury · Wellness · Transformation</p>
+    </div>
+  </footer>
+    
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
